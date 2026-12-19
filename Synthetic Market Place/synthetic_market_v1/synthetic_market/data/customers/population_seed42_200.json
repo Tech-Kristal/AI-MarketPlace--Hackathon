@@ -1,0 +1,4724 @@
+[
+  {
+    "id": "C001",
+    "name": "Ines Haddad",
+    "occupation": "Retail worker",
+    "income_level": "low",
+    "budget": 48.0,
+    "personality": {
+      "price_sensitivity": 0.64,
+      "quality_priority": 0.03,
+      "brand_loyalty": 0.28,
+      "innovation_interest": 0.22
+    },
+    "preferences": {
+      "interests": [
+        "music"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "quality_seeker"
+  },
+  {
+    "id": "C002",
+    "name": "Yuki Rossi",
+    "occupation": "Software engineer",
+    "income_level": "high",
+    "budget": 1606.0,
+    "personality": {
+      "price_sensitivity": 0.51,
+      "quality_priority": 0.03,
+      "brand_loyalty": 0.2,
+      "innovation_interest": 0.65
+    },
+    "preferences": {
+      "interests": [
+        "technology",
+        "fitness"
+      ],
+      "preferred_brands": [
+        "Bose",
+        "Samsung"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "research_driven"
+  },
+  {
+    "id": "C003",
+    "name": "Diego Patel",
+    "occupation": "Retail worker",
+    "income_level": "low",
+    "budget": 107.0,
+    "personality": {
+      "price_sensitivity": 0.16,
+      "quality_priority": 0.96,
+      "brand_loyalty": 0.34,
+      "innovation_interest": 0.09
+    },
+    "preferences": {
+      "interests": [
+        "photography"
+      ],
+      "preferred_brands": [
+        "Sony",
+        "Bose"
+      ],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "impulsive"
+  },
+  {
+    "id": "C004",
+    "name": "Sam Silva",
+    "occupation": "Small business owner",
+    "income_level": "high",
+    "budget": 766.0,
+    "personality": {
+      "price_sensitivity": 0.55,
+      "quality_priority": 0.83,
+      "brand_loyalty": 0.62,
+      "innovation_interest": 0.86
+    },
+    "preferences": {
+      "interests": [
+        "music",
+        "gaming"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "brand_driven"
+  },
+  {
+    "id": "C005",
+    "name": "Sam Patel",
+    "occupation": "Nurse",
+    "income_level": "middle",
+    "budget": 475.0,
+    "personality": {
+      "price_sensitivity": 0.28,
+      "quality_priority": 0.64,
+      "brand_loyalty": 0.36,
+      "innovation_interest": 0.37
+    },
+    "preferences": {
+      "interests": [
+        "outdoors"
+      ],
+      "preferred_brands": [
+        "Apple",
+        "Generic"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "impulsive"
+  },
+  {
+    "id": "C006",
+    "name": "Yuki Silva",
+    "occupation": "Accountant",
+    "income_level": "middle",
+    "budget": 612.0,
+    "personality": {
+      "price_sensitivity": 0.38,
+      "quality_priority": 0.99,
+      "brand_loyalty": 0.64,
+      "innovation_interest": 0.56
+    },
+    "preferences": {
+      "interests": [
+        "fashion",
+        "travel"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "quality_seeker"
+  },
+  {
+    "id": "C007",
+    "name": "Elena Rossi",
+    "occupation": "Retired",
+    "income_level": "middle",
+    "budget": 153.0,
+    "personality": {
+      "price_sensitivity": 0.91,
+      "quality_priority": 0.57,
+      "brand_loyalty": 0.72,
+      "innovation_interest": 0.21
+    },
+    "preferences": {
+      "interests": [
+        "fitness",
+        "gaming"
+      ],
+      "preferred_brands": [
+        "Anker",
+        "Generic"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C008",
+    "name": "Nadia Rossi",
+    "occupation": "Warehouse worker",
+    "income_level": "low",
+    "budget": 53.0,
+    "personality": {
+      "price_sensitivity": 0.75,
+      "quality_priority": 0.43,
+      "brand_loyalty": 0.58,
+      "innovation_interest": 0.36
+    },
+    "preferences": {
+      "interests": [
+        "music"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C009",
+    "name": "Nadia Okafor",
+    "occupation": "Small business owner",
+    "income_level": "high",
+    "budget": 1433.0,
+    "personality": {
+      "price_sensitivity": 0.16,
+      "quality_priority": 0.68,
+      "brand_loyalty": 0.6,
+      "innovation_interest": 0.38
+    },
+    "preferences": {
+      "interests": [
+        "music"
+      ],
+      "preferred_brands": [
+        "Anker",
+        "Samsung"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "research_driven"
+  },
+  {
+    "id": "C010",
+    "name": "Nadia Khan",
+    "occupation": "Teacher",
+    "income_level": "middle",
+    "budget": 470.0,
+    "personality": {
+      "price_sensitivity": 0.34,
+      "quality_priority": 0.29,
+      "brand_loyalty": 0.16,
+      "innovation_interest": 0.0
+    },
+    "preferences": {
+      "interests": [
+        "outdoors",
+        "gaming"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "brand_driven"
+  },
+  {
+    "id": "C011",
+    "name": "Tomas Moreau",
+    "occupation": "Student",
+    "income_level": "low",
+    "budget": 82.0,
+    "personality": {
+      "price_sensitivity": 0.76,
+      "quality_priority": 0.54,
+      "brand_loyalty": 0.78,
+      "innovation_interest": 0.53
+    },
+    "preferences": {
+      "interests": [
+        "music"
+      ],
+      "preferred_brands": [
+        "Generic"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C012",
+    "name": "Ravi Novak",
+    "occupation": "Retired",
+    "income_level": "middle",
+    "budget": 145.0,
+    "personality": {
+      "price_sensitivity": 0.24,
+      "quality_priority": 0.24,
+      "brand_loyalty": 0.57,
+      "innovation_interest": 0.08
+    },
+    "preferences": {
+      "interests": [
+        "photography",
+        "outdoors",
+        "fitness"
+      ],
+      "preferred_brands": [
+        "Anker"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "quality_seeker"
+  },
+  {
+    "id": "C013",
+    "name": "Elena Moreau",
+    "occupation": "Nurse",
+    "income_level": "middle",
+    "budget": 374.0,
+    "personality": {
+      "price_sensitivity": 0.42,
+      "quality_priority": 0.21,
+      "brand_loyalty": 0.54,
+      "innovation_interest": 0.73
+    },
+    "preferences": {
+      "interests": [
+        "photography",
+        "music",
+        "gaming"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "impulsive"
+  },
+  {
+    "id": "C014",
+    "name": "Yuki Khan",
+    "occupation": "Retail worker",
+    "income_level": "low",
+    "budget": 48.0,
+    "personality": {
+      "price_sensitivity": 0.34,
+      "quality_priority": 0.59,
+      "brand_loyalty": 0.23,
+      "innovation_interest": 0.22
+    },
+    "preferences": {
+      "interests": [
+        "music",
+        "outdoors"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "quality_seeker"
+  },
+  {
+    "id": "C015",
+    "name": "Yuki Rossi",
+    "occupation": "Small business owner",
+    "income_level": "high",
+    "budget": 1133.0,
+    "personality": {
+      "price_sensitivity": 0.67,
+      "quality_priority": 0.21,
+      "brand_loyalty": 0.13,
+      "innovation_interest": 0.94
+    },
+    "preferences": {
+      "interests": [
+        "music"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "research_driven"
+  },
+  {
+    "id": "C016",
+    "name": "Elena Moreau",
+    "occupation": "Retail worker",
+    "income_level": "low",
+    "budget": 67.0,
+    "personality": {
+      "price_sensitivity": 0.43,
+      "quality_priority": 0.42,
+      "brand_loyalty": 0.47,
+      "innovation_interest": 0.73
+    },
+    "preferences": {
+      "interests": [
+        "gaming"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "quality_seeker"
+  },
+  {
+    "id": "C017",
+    "name": "Ravi Khan",
+    "occupation": "Retail worker",
+    "income_level": "low",
+    "budget": 52.0,
+    "personality": {
+      "price_sensitivity": 0.45,
+      "quality_priority": 0.42,
+      "brand_loyalty": 0.28,
+      "innovation_interest": 0.25
+    },
+    "preferences": {
+      "interests": [
+        "outdoors",
+        "technology",
+        "music"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "research_driven"
+  },
+  {
+    "id": "C018",
+    "name": "Alex Haddad",
+    "occupation": "Warehouse worker",
+    "income_level": "low",
+    "budget": 97.0,
+    "personality": {
+      "price_sensitivity": 0.41,
+      "quality_priority": 0.48,
+      "brand_loyalty": 0.86,
+      "innovation_interest": 0.9
+    },
+    "preferences": {
+      "interests": [
+        "travel",
+        "fashion"
+      ],
+      "preferred_brands": [
+        "Logitech",
+        "Anker"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "research_driven"
+  },
+  {
+    "id": "C019",
+    "name": "Ravi Silva",
+    "occupation": "Small business owner",
+    "income_level": "high",
+    "budget": 942.0,
+    "personality": {
+      "price_sensitivity": 0.72,
+      "quality_priority": 0.15,
+      "brand_loyalty": 0.3,
+      "innovation_interest": 0.97
+    },
+    "preferences": {
+      "interests": [
+        "technology"
+      ],
+      "preferred_brands": [
+        "Bose",
+        "Anker"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C020",
+    "name": "Yuki Haddad",
+    "occupation": "Small business owner",
+    "income_level": "high",
+    "budget": 545.0,
+    "personality": {
+      "price_sensitivity": 0.16,
+      "quality_priority": 0.96,
+      "brand_loyalty": 0.08,
+      "innovation_interest": 0.19
+    },
+    "preferences": {
+      "interests": [
+        "gaming",
+        "technology",
+        "music"
+      ],
+      "preferred_brands": [
+        "Logitech"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "quality_seeker"
+  },
+  {
+    "id": "C021",
+    "name": "Chen Haddad",
+    "occupation": "Accountant",
+    "income_level": "middle",
+    "budget": 267.0,
+    "personality": {
+      "price_sensitivity": 0.57,
+      "quality_priority": 0.32,
+      "brand_loyalty": 0.26,
+      "innovation_interest": 0.67
+    },
+    "preferences": {
+      "interests": [
+        "travel",
+        "photography",
+        "cooking"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "brand_driven"
+  },
+  {
+    "id": "C022",
+    "name": "Liam Moreau",
+    "occupation": "Nurse",
+    "income_level": "middle",
+    "budget": 185.0,
+    "personality": {
+      "price_sensitivity": 0.46,
+      "quality_priority": 1.0,
+      "brand_loyalty": 1.0,
+      "innovation_interest": 0.07
+    },
+    "preferences": {
+      "interests": [
+        "cooking"
+      ],
+      "preferred_brands": [
+        "Apple"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "impulsive"
+  },
+  {
+    "id": "C023",
+    "name": "Alex Berg",
+    "occupation": "Software engineer",
+    "income_level": "high",
+    "budget": 1013.0,
+    "personality": {
+      "price_sensitivity": 0.83,
+      "quality_priority": 0.7,
+      "brand_loyalty": 0.61,
+      "innovation_interest": 0.99
+    },
+    "preferences": {
+      "interests": [
+        "music",
+        "fitness",
+        "travel"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C024",
+    "name": "Omar Okafor",
+    "occupation": "Accountant",
+    "income_level": "middle",
+    "budget": 458.0,
+    "personality": {
+      "price_sensitivity": 0.74,
+      "quality_priority": 0.16,
+      "brand_loyalty": 0.28,
+      "innovation_interest": 0.21
+    },
+    "preferences": {
+      "interests": [
+        "travel",
+        "technology"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C025",
+    "name": "Hana Berg",
+    "occupation": "Teacher",
+    "income_level": "middle",
+    "budget": 368.0,
+    "personality": {
+      "price_sensitivity": 0.42,
+      "quality_priority": 0.28,
+      "brand_loyalty": 0.0,
+      "innovation_interest": 0.77
+    },
+    "preferences": {
+      "interests": [
+        "technology",
+        "music",
+        "outdoors"
+      ],
+      "preferred_brands": [
+        "Apple",
+        "Anker"
+      ],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "brand_driven"
+  },
+  {
+    "id": "C026",
+    "name": "Diego Silva",
+    "occupation": "Teacher",
+    "income_level": "middle",
+    "budget": 333.0,
+    "personality": {
+      "price_sensitivity": 0.83,
+      "quality_priority": 0.58,
+      "brand_loyalty": 0.15,
+      "innovation_interest": 0.13
+    },
+    "preferences": {
+      "interests": [
+        "gaming"
+      ],
+      "preferred_brands": [
+        "Sony",
+        "Samsung"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C027",
+    "name": "Sofia Novak",
+    "occupation": "Nurse",
+    "income_level": "middle",
+    "budget": 361.0,
+    "personality": {
+      "price_sensitivity": 0.88,
+      "quality_priority": 0.41,
+      "brand_loyalty": 0.62,
+      "innovation_interest": 0.15
+    },
+    "preferences": {
+      "interests": [
+        "fitness"
+      ],
+      "preferred_brands": [
+        "Samsung",
+        "Bose"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C028",
+    "name": "Elena Silva",
+    "occupation": "Retail worker",
+    "income_level": "low",
+    "budget": 160.0,
+    "personality": {
+      "price_sensitivity": 0.86,
+      "quality_priority": 0.81,
+      "brand_loyalty": 0.27,
+      "innovation_interest": 0.79
+    },
+    "preferences": {
+      "interests": [
+        "gaming"
+      ],
+      "preferred_brands": [
+        "Samsung"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C029",
+    "name": "Amara Okafor",
+    "occupation": "Freelance designer",
+    "income_level": "middle",
+    "budget": 171.0,
+    "personality": {
+      "price_sensitivity": 0.82,
+      "quality_priority": 0.87,
+      "brand_loyalty": 0.22,
+      "innovation_interest": 0.66
+    },
+    "preferences": {
+      "interests": [
+        "cooking",
+        "outdoors"
+      ],
+      "preferred_brands": [
+        "Logitech"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C030",
+    "name": "Maria Khan",
+    "occupation": "Small business owner",
+    "income_level": "high",
+    "budget": 1189.0,
+    "personality": {
+      "price_sensitivity": 0.33,
+      "quality_priority": 0.03,
+      "brand_loyalty": 0.88,
+      "innovation_interest": 0.26
+    },
+    "preferences": {
+      "interests": [
+        "cooking",
+        "fashion"
+      ],
+      "preferred_brands": [
+        "Anker",
+        "Sony"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "impulsive"
+  },
+  {
+    "id": "C031",
+    "name": "Ravi Tanaka",
+    "occupation": "Software engineer",
+    "income_level": "high",
+    "budget": 1145.0,
+    "personality": {
+      "price_sensitivity": 0.9,
+      "quality_priority": 0.19,
+      "brand_loyalty": 0.04,
+      "innovation_interest": 0.44
+    },
+    "preferences": {
+      "interests": [
+        "music",
+        "cooking"
+      ],
+      "preferred_brands": [
+        "Samsung",
+        "Logitech"
+      ],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C032",
+    "name": "Noah Berg",
+    "occupation": "Freelance designer",
+    "income_level": "middle",
+    "budget": 230.0,
+    "personality": {
+      "price_sensitivity": 0.72,
+      "quality_priority": 0.3,
+      "brand_loyalty": 0.31,
+      "innovation_interest": 0.41
+    },
+    "preferences": {
+      "interests": [
+        "fashion"
+      ],
+      "preferred_brands": [
+        "Bose",
+        "Logitech"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C033",
+    "name": "Noah Okafor",
+    "occupation": "Student",
+    "income_level": "low",
+    "budget": 46.0,
+    "personality": {
+      "price_sensitivity": 0.9,
+      "quality_priority": 0.62,
+      "brand_loyalty": 0.3,
+      "innovation_interest": 0.55
+    },
+    "preferences": {
+      "interests": [
+        "reading",
+        "cooking"
+      ],
+      "preferred_brands": [
+        "Bose"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C034",
+    "name": "Noah Berg",
+    "occupation": "Warehouse worker",
+    "income_level": "low",
+    "budget": 115.0,
+    "personality": {
+      "price_sensitivity": 0.68,
+      "quality_priority": 0.51,
+      "brand_loyalty": 0.79,
+      "innovation_interest": 0.96
+    },
+    "preferences": {
+      "interests": [
+        "gaming"
+      ],
+      "preferred_brands": [
+        "Samsung",
+        "Apple"
+      ],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "quality_seeker"
+  },
+  {
+    "id": "C035",
+    "name": "Kofi Patel",
+    "occupation": "Retail worker",
+    "income_level": "low",
+    "budget": 89.0,
+    "personality": {
+      "price_sensitivity": 0.15,
+      "quality_priority": 0.05,
+      "brand_loyalty": 0.98,
+      "innovation_interest": 0.61
+    },
+    "preferences": {
+      "interests": [
+        "fashion",
+        "photography",
+        "reading"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "research_driven"
+  },
+  {
+    "id": "C036",
+    "name": "Yuki Novak",
+    "occupation": "Retail worker",
+    "income_level": "low",
+    "budget": 172.0,
+    "personality": {
+      "price_sensitivity": 0.66,
+      "quality_priority": 0.01,
+      "brand_loyalty": 0.75,
+      "innovation_interest": 0.77
+    },
+    "preferences": {
+      "interests": [
+        "technology",
+        "outdoors"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "research_driven"
+  },
+  {
+    "id": "C037",
+    "name": "Hana Patel",
+    "occupation": "Small business owner",
+    "income_level": "high",
+    "budget": 1333.0,
+    "personality": {
+      "price_sensitivity": 0.46,
+      "quality_priority": 0.8,
+      "brand_loyalty": 0.67,
+      "innovation_interest": 0.99
+    },
+    "preferences": {
+      "interests": [
+        "outdoors",
+        "photography"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "impulsive"
+  },
+  {
+    "id": "C038",
+    "name": "Nadia Rossi",
+    "occupation": "Teacher",
+    "income_level": "middle",
+    "budget": 470.0,
+    "personality": {
+      "price_sensitivity": 0.86,
+      "quality_priority": 0.45,
+      "brand_loyalty": 0.75,
+      "innovation_interest": 0.84
+    },
+    "preferences": {
+      "interests": [
+        "travel"
+      ],
+      "preferred_brands": [
+        "Sony"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C039",
+    "name": "Yuki Haddad",
+    "occupation": "Warehouse worker",
+    "income_level": "low",
+    "budget": 69.0,
+    "personality": {
+      "price_sensitivity": 0.29,
+      "quality_priority": 0.27,
+      "brand_loyalty": 0.32,
+      "innovation_interest": 0.54
+    },
+    "preferences": {
+      "interests": [
+        "gaming",
+        "music",
+        "fashion"
+      ],
+      "preferred_brands": [
+        "Samsung"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "brand_driven"
+  },
+  {
+    "id": "C040",
+    "name": "Ines Haddad",
+    "occupation": "Small business owner",
+    "income_level": "high",
+    "budget": 1276.0,
+    "personality": {
+      "price_sensitivity": 0.47,
+      "quality_priority": 0.06,
+      "brand_loyalty": 0.83,
+      "innovation_interest": 0.39
+    },
+    "preferences": {
+      "interests": [
+        "cooking"
+      ],
+      "preferred_brands": [
+        "Generic"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "quality_seeker"
+  },
+  {
+    "id": "C041",
+    "name": "Tomas Tanaka",
+    "occupation": "Software engineer",
+    "income_level": "high",
+    "budget": 1399.0,
+    "personality": {
+      "price_sensitivity": 0.85,
+      "quality_priority": 0.95,
+      "brand_loyalty": 0.42,
+      "innovation_interest": 0.75
+    },
+    "preferences": {
+      "interests": [
+        "travel"
+      ],
+      "preferred_brands": [
+        "Bose"
+      ],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C042",
+    "name": "Tomas Berg",
+    "occupation": "Retired",
+    "income_level": "middle",
+    "budget": 93.0,
+    "personality": {
+      "price_sensitivity": 0.39,
+      "quality_priority": 0.67,
+      "brand_loyalty": 0.8,
+      "innovation_interest": 0.72
+    },
+    "preferences": {
+      "interests": [
+        "reading",
+        "technology"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "brand_driven"
+  },
+  {
+    "id": "C043",
+    "name": "Hana Moreau",
+    "occupation": "Accountant",
+    "income_level": "middle",
+    "budget": 372.0,
+    "personality": {
+      "price_sensitivity": 0.43,
+      "quality_priority": 0.87,
+      "brand_loyalty": 0.18,
+      "innovation_interest": 0.26
+    },
+    "preferences": {
+      "interests": [
+        "travel",
+        "fashion"
+      ],
+      "preferred_brands": [
+        "Generic"
+      ],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "brand_driven"
+  },
+  {
+    "id": "C044",
+    "name": "Maria Silva",
+    "occupation": "Nurse",
+    "income_level": "middle",
+    "budget": 276.0,
+    "personality": {
+      "price_sensitivity": 0.47,
+      "quality_priority": 0.75,
+      "brand_loyalty": 0.05,
+      "innovation_interest": 0.95
+    },
+    "preferences": {
+      "interests": [
+        "technology"
+      ],
+      "preferred_brands": [
+        "Apple",
+        "Generic"
+      ],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "quality_seeker"
+  },
+  {
+    "id": "C045",
+    "name": "Sofia Patel",
+    "occupation": "Teacher",
+    "income_level": "middle",
+    "budget": 460.0,
+    "personality": {
+      "price_sensitivity": 0.47,
+      "quality_priority": 0.11,
+      "brand_loyalty": 0.95,
+      "innovation_interest": 0.47
+    },
+    "preferences": {
+      "interests": [
+        "music",
+        "fitness",
+        "travel"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "impulsive"
+  },
+  {
+    "id": "C046",
+    "name": "Sam Patel",
+    "occupation": "Freelance designer",
+    "income_level": "middle",
+    "budget": 348.0,
+    "personality": {
+      "price_sensitivity": 0.03,
+      "quality_priority": 0.31,
+      "brand_loyalty": 0.68,
+      "innovation_interest": 0.96
+    },
+    "preferences": {
+      "interests": [
+        "travel"
+      ],
+      "preferred_brands": [
+        "Anker",
+        "Sony"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "brand_driven"
+  },
+  {
+    "id": "C047",
+    "name": "Amara Silva",
+    "occupation": "Software engineer",
+    "income_level": "high",
+    "budget": 1260.0,
+    "personality": {
+      "price_sensitivity": 0.78,
+      "quality_priority": 0.35,
+      "brand_loyalty": 0.43,
+      "innovation_interest": 0.37
+    },
+    "preferences": {
+      "interests": [
+        "music",
+        "fashion"
+      ],
+      "preferred_brands": [
+        "Logitech"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C048",
+    "name": "Tomas Berg",
+    "occupation": "Teacher",
+    "income_level": "middle",
+    "budget": 397.0,
+    "personality": {
+      "price_sensitivity": 0.71,
+      "quality_priority": 0.44,
+      "brand_loyalty": 0.73,
+      "innovation_interest": 0.97
+    },
+    "preferences": {
+      "interests": [
+        "fashion",
+        "travel"
+      ],
+      "preferred_brands": [
+        "Generic"
+      ],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C049",
+    "name": "Ines Patel",
+    "occupation": "Retired",
+    "income_level": "middle",
+    "budget": 274.0,
+    "personality": {
+      "price_sensitivity": 0.83,
+      "quality_priority": 0.09,
+      "brand_loyalty": 0.88,
+      "innovation_interest": 0.24
+    },
+    "preferences": {
+      "interests": [
+        "technology",
+        "photography"
+      ],
+      "preferred_brands": [
+        "Apple"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C050",
+    "name": "Nadia Tanaka",
+    "occupation": "Teacher",
+    "income_level": "middle",
+    "budget": 193.0,
+    "personality": {
+      "price_sensitivity": 0.21,
+      "quality_priority": 0.8,
+      "brand_loyalty": 0.34,
+      "innovation_interest": 0.88
+    },
+    "preferences": {
+      "interests": [
+        "fashion"
+      ],
+      "preferred_brands": [
+        "Anker"
+      ],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "quality_seeker"
+  },
+  {
+    "id": "C051",
+    "name": "Yuki Haddad",
+    "occupation": "Retail worker",
+    "income_level": "low",
+    "budget": 102.0,
+    "personality": {
+      "price_sensitivity": 0.69,
+      "quality_priority": 0.65,
+      "brand_loyalty": 0.49,
+      "innovation_interest": 0.79
+    },
+    "preferences": {
+      "interests": [
+        "reading",
+        "cooking"
+      ],
+      "preferred_brands": [
+        "Anker"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "impulsive"
+  },
+  {
+    "id": "C052",
+    "name": "Noah Okafor",
+    "occupation": "Retired",
+    "income_level": "middle",
+    "budget": 198.0,
+    "personality": {
+      "price_sensitivity": 0.34,
+      "quality_priority": 1.0,
+      "brand_loyalty": 0.55,
+      "innovation_interest": 0.35
+    },
+    "preferences": {
+      "interests": [
+        "gaming"
+      ],
+      "preferred_brands": [
+        "Sony"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "impulsive"
+  },
+  {
+    "id": "C053",
+    "name": "Ines Berg",
+    "occupation": "Retired",
+    "income_level": "middle",
+    "budget": 385.0,
+    "personality": {
+      "price_sensitivity": 0.54,
+      "quality_priority": 0.76,
+      "brand_loyalty": 0.19,
+      "innovation_interest": 0.22
+    },
+    "preferences": {
+      "interests": [
+        "music",
+        "gaming"
+      ],
+      "preferred_brands": [
+        "Apple"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "impulsive"
+  },
+  {
+    "id": "C054",
+    "name": "Liam Rossi",
+    "occupation": "Student",
+    "income_level": "low",
+    "budget": 33.0,
+    "personality": {
+      "price_sensitivity": 0.18,
+      "quality_priority": 0.01,
+      "brand_loyalty": 0.53,
+      "innovation_interest": 0.27
+    },
+    "preferences": {
+      "interests": [
+        "reading"
+      ],
+      "preferred_brands": [
+        "Bose"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "impulsive"
+  },
+  {
+    "id": "C055",
+    "name": "Sam Haddad",
+    "occupation": "Retired",
+    "income_level": "middle",
+    "budget": 331.0,
+    "personality": {
+      "price_sensitivity": 0.44,
+      "quality_priority": 0.18,
+      "brand_loyalty": 0.05,
+      "innovation_interest": 0.94
+    },
+    "preferences": {
+      "interests": [
+        "reading"
+      ],
+      "preferred_brands": [
+        "Logitech",
+        "Sony"
+      ],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "quality_seeker"
+  },
+  {
+    "id": "C056",
+    "name": "Tomas Patel",
+    "occupation": "Retail worker",
+    "income_level": "low",
+    "budget": 198.0,
+    "personality": {
+      "price_sensitivity": 0.15,
+      "quality_priority": 0.56,
+      "brand_loyalty": 0.3,
+      "innovation_interest": 0.99
+    },
+    "preferences": {
+      "interests": [
+        "outdoors"
+      ],
+      "preferred_brands": [
+        "Bose"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "research_driven"
+  },
+  {
+    "id": "C057",
+    "name": "Omar Tanaka",
+    "occupation": "Student",
+    "income_level": "low",
+    "budget": 53.0,
+    "personality": {
+      "price_sensitivity": 0.3,
+      "quality_priority": 0.59,
+      "brand_loyalty": 0.43,
+      "innovation_interest": 0.57
+    },
+    "preferences": {
+      "interests": [
+        "music",
+        "fitness",
+        "gaming"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "quality_seeker"
+  },
+  {
+    "id": "C058",
+    "name": "Yuki Okafor",
+    "occupation": "Teacher",
+    "income_level": "middle",
+    "budget": 294.0,
+    "personality": {
+      "price_sensitivity": 0.08,
+      "quality_priority": 0.0,
+      "brand_loyalty": 0.45,
+      "innovation_interest": 0.59
+    },
+    "preferences": {
+      "interests": [
+        "photography",
+        "music",
+        "gaming"
+      ],
+      "preferred_brands": [
+        "Generic"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "quality_seeker"
+  },
+  {
+    "id": "C059",
+    "name": "Chen Novak",
+    "occupation": "Nurse",
+    "income_level": "middle",
+    "budget": 186.0,
+    "personality": {
+      "price_sensitivity": 0.59,
+      "quality_priority": 0.8,
+      "brand_loyalty": 0.2,
+      "innovation_interest": 0.11
+    },
+    "preferences": {
+      "interests": [
+        "fitness"
+      ],
+      "preferred_brands": [
+        "Anker"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "brand_driven"
+  },
+  {
+    "id": "C060",
+    "name": "Elena Okafor",
+    "occupation": "Teacher",
+    "income_level": "middle",
+    "budget": 406.0,
+    "personality": {
+      "price_sensitivity": 0.82,
+      "quality_priority": 0.92,
+      "brand_loyalty": 0.44,
+      "innovation_interest": 0.47
+    },
+    "preferences": {
+      "interests": [
+        "photography",
+        "reading",
+        "music"
+      ],
+      "preferred_brands": [
+        "Sony",
+        "Bose"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C061",
+    "name": "Chen Patel",
+    "occupation": "Small business owner",
+    "income_level": "high",
+    "budget": 382.0,
+    "personality": {
+      "price_sensitivity": 0.32,
+      "quality_priority": 0.25,
+      "brand_loyalty": 0.09,
+      "innovation_interest": 0.96
+    },
+    "preferences": {
+      "interests": [
+        "photography"
+      ],
+      "preferred_brands": [
+        "Logitech",
+        "Bose"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "quality_seeker"
+  },
+  {
+    "id": "C062",
+    "name": "Diego Haddad",
+    "occupation": "Retail worker",
+    "income_level": "low",
+    "budget": 125.0,
+    "personality": {
+      "price_sensitivity": 0.18,
+      "quality_priority": 0.59,
+      "brand_loyalty": 0.63,
+      "innovation_interest": 0.49
+    },
+    "preferences": {
+      "interests": [
+        "music",
+        "fitness"
+      ],
+      "preferred_brands": [
+        "Bose"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "research_driven"
+  },
+  {
+    "id": "C063",
+    "name": "Sam Moreau",
+    "occupation": "Student",
+    "income_level": "low",
+    "budget": 52.0,
+    "personality": {
+      "price_sensitivity": 0.5,
+      "quality_priority": 0.66,
+      "brand_loyalty": 0.4,
+      "innovation_interest": 0.76
+    },
+    "preferences": {
+      "interests": [
+        "music",
+        "fashion"
+      ],
+      "preferred_brands": [
+        "Generic",
+        "Sony"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "research_driven"
+  },
+  {
+    "id": "C064",
+    "name": "Lucas Rossi",
+    "occupation": "Small business owner",
+    "income_level": "high",
+    "budget": 405.0,
+    "personality": {
+      "price_sensitivity": 0.87,
+      "quality_priority": 0.46,
+      "brand_loyalty": 0.05,
+      "innovation_interest": 0.52
+    },
+    "preferences": {
+      "interests": [
+        "travel"
+      ],
+      "preferred_brands": [
+        "Apple",
+        "Samsung"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C065",
+    "name": "Sofia Okafor",
+    "occupation": "Nurse",
+    "income_level": "middle",
+    "budget": 432.0,
+    "personality": {
+      "price_sensitivity": 0.88,
+      "quality_priority": 0.48,
+      "brand_loyalty": 0.03,
+      "innovation_interest": 0.63
+    },
+    "preferences": {
+      "interests": [
+        "outdoors"
+      ],
+      "preferred_brands": [
+        "Sony"
+      ],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C066",
+    "name": "Lucas Okafor",
+    "occupation": "Warehouse worker",
+    "income_level": "low",
+    "budget": 160.0,
+    "personality": {
+      "price_sensitivity": 0.99,
+      "quality_priority": 0.91,
+      "brand_loyalty": 0.46,
+      "innovation_interest": 0.12
+    },
+    "preferences": {
+      "interests": [
+        "travel",
+        "fashion",
+        "photography"
+      ],
+      "preferred_brands": [
+        "Apple"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C067",
+    "name": "Chen Haddad",
+    "occupation": "Warehouse worker",
+    "income_level": "low",
+    "budget": 117.0,
+    "personality": {
+      "price_sensitivity": 0.55,
+      "quality_priority": 0.38,
+      "brand_loyalty": 0.92,
+      "innovation_interest": 0.51
+    },
+    "preferences": {
+      "interests": [
+        "travel",
+        "technology",
+        "reading"
+      ],
+      "preferred_brands": [
+        "Samsung",
+        "Anker"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "quality_seeker"
+  },
+  {
+    "id": "C068",
+    "name": "Amara Berg",
+    "occupation": "Accountant",
+    "income_level": "middle",
+    "budget": 590.0,
+    "personality": {
+      "price_sensitivity": 1.0,
+      "quality_priority": 0.49,
+      "brand_loyalty": 0.15,
+      "innovation_interest": 0.54
+    },
+    "preferences": {
+      "interests": [
+        "fashion",
+        "photography",
+        "cooking"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C069",
+    "name": "Elena Haddad",
+    "occupation": "Accountant",
+    "income_level": "middle",
+    "budget": 539.0,
+    "personality": {
+      "price_sensitivity": 0.24,
+      "quality_priority": 0.38,
+      "brand_loyalty": 0.86,
+      "innovation_interest": 0.41
+    },
+    "preferences": {
+      "interests": [
+        "fitness",
+        "photography",
+        "technology"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "research_driven"
+  },
+  {
+    "id": "C070",
+    "name": "Nadia Rossi",
+    "occupation": "Retail worker",
+    "income_level": "low",
+    "budget": 43.0,
+    "personality": {
+      "price_sensitivity": 0.97,
+      "quality_priority": 0.33,
+      "brand_loyalty": 0.1,
+      "innovation_interest": 0.85
+    },
+    "preferences": {
+      "interests": [
+        "fitness",
+        "fashion",
+        "reading"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C071",
+    "name": "Amara Berg",
+    "occupation": "Retail worker",
+    "income_level": "low",
+    "budget": 137.0,
+    "personality": {
+      "price_sensitivity": 0.78,
+      "quality_priority": 0.27,
+      "brand_loyalty": 0.62,
+      "innovation_interest": 0.4
+    },
+    "preferences": {
+      "interests": [
+        "photography",
+        "outdoors"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C072",
+    "name": "Priya Khan",
+    "occupation": "Retail worker",
+    "income_level": "low",
+    "budget": 153.0,
+    "personality": {
+      "price_sensitivity": 0.07,
+      "quality_priority": 0.63,
+      "brand_loyalty": 0.92,
+      "innovation_interest": 1.0
+    },
+    "preferences": {
+      "interests": [
+        "travel"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "research_driven"
+  },
+  {
+    "id": "C073",
+    "name": "Ines Novak",
+    "occupation": "Nurse",
+    "income_level": "middle",
+    "budget": 237.0,
+    "personality": {
+      "price_sensitivity": 0.32,
+      "quality_priority": 0.06,
+      "brand_loyalty": 0.36,
+      "innovation_interest": 0.43
+    },
+    "preferences": {
+      "interests": [
+        "music"
+      ],
+      "preferred_brands": [
+        "Generic",
+        "Bose"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "research_driven"
+  },
+  {
+    "id": "C074",
+    "name": "Chen Silva",
+    "occupation": "Teacher",
+    "income_level": "middle",
+    "budget": 388.0,
+    "personality": {
+      "price_sensitivity": 0.68,
+      "quality_priority": 0.5,
+      "brand_loyalty": 0.58,
+      "innovation_interest": 0.23
+    },
+    "preferences": {
+      "interests": [
+        "outdoors",
+        "fitness"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "research_driven"
+  },
+  {
+    "id": "C075",
+    "name": "Hana Okafor",
+    "occupation": "Teacher",
+    "income_level": "middle",
+    "budget": 251.0,
+    "personality": {
+      "price_sensitivity": 0.95,
+      "quality_priority": 0.99,
+      "brand_loyalty": 0.3,
+      "innovation_interest": 0.96
+    },
+    "preferences": {
+      "interests": [
+        "photography",
+        "music"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C076",
+    "name": "Alex Patel",
+    "occupation": "Freelance designer",
+    "income_level": "middle",
+    "budget": 150.0,
+    "personality": {
+      "price_sensitivity": 0.57,
+      "quality_priority": 0.57,
+      "brand_loyalty": 0.99,
+      "innovation_interest": 0.3
+    },
+    "preferences": {
+      "interests": [
+        "photography",
+        "travel",
+        "gaming"
+      ],
+      "preferred_brands": [
+        "Generic",
+        "Samsung"
+      ],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "impulsive"
+  },
+  {
+    "id": "C077",
+    "name": "Maria Okafor",
+    "occupation": "Warehouse worker",
+    "income_level": "low",
+    "budget": 142.0,
+    "personality": {
+      "price_sensitivity": 0.64,
+      "quality_priority": 0.62,
+      "brand_loyalty": 0.68,
+      "innovation_interest": 0.72
+    },
+    "preferences": {
+      "interests": [
+        "reading"
+      ],
+      "preferred_brands": [
+        "Logitech"
+      ],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "quality_seeker"
+  },
+  {
+    "id": "C078",
+    "name": "Nadia Berg",
+    "occupation": "Warehouse worker",
+    "income_level": "low",
+    "budget": 99.0,
+    "personality": {
+      "price_sensitivity": 0.09,
+      "quality_priority": 0.3,
+      "brand_loyalty": 0.75,
+      "innovation_interest": 0.18
+    },
+    "preferences": {
+      "interests": [
+        "travel"
+      ],
+      "preferred_brands": [
+        "Generic"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "impulsive"
+  },
+  {
+    "id": "C079",
+    "name": "Yuki Haddad",
+    "occupation": "Warehouse worker",
+    "income_level": "low",
+    "budget": 172.0,
+    "personality": {
+      "price_sensitivity": 0.75,
+      "quality_priority": 0.34,
+      "brand_loyalty": 0.12,
+      "innovation_interest": 0.96
+    },
+    "preferences": {
+      "interests": [
+        "music",
+        "fashion"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C080",
+    "name": "Diego Khan",
+    "occupation": "Small business owner",
+    "income_level": "high",
+    "budget": 778.0,
+    "personality": {
+      "price_sensitivity": 0.54,
+      "quality_priority": 0.45,
+      "brand_loyalty": 0.67,
+      "innovation_interest": 0.67
+    },
+    "preferences": {
+      "interests": [
+        "technology",
+        "outdoors"
+      ],
+      "preferred_brands": [
+        "Anker"
+      ],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "research_driven"
+  },
+  {
+    "id": "C081",
+    "name": "Liam Silva",
+    "occupation": "Freelance designer",
+    "income_level": "middle",
+    "budget": 138.0,
+    "personality": {
+      "price_sensitivity": 0.65,
+      "quality_priority": 0.64,
+      "brand_loyalty": 0.46,
+      "innovation_interest": 0.7
+    },
+    "preferences": {
+      "interests": [
+        "photography",
+        "music"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "quality_seeker"
+  },
+  {
+    "id": "C082",
+    "name": "Kofi Patel",
+    "occupation": "Software engineer",
+    "income_level": "high",
+    "budget": 1920.0,
+    "personality": {
+      "price_sensitivity": 0.89,
+      "quality_priority": 0.14,
+      "brand_loyalty": 0.45,
+      "innovation_interest": 0.67
+    },
+    "preferences": {
+      "interests": [
+        "fitness",
+        "fashion",
+        "music"
+      ],
+      "preferred_brands": [
+        "Anker"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C083",
+    "name": "Yuki Moreau",
+    "occupation": "Retired",
+    "income_level": "middle",
+    "budget": 130.0,
+    "personality": {
+      "price_sensitivity": 0.94,
+      "quality_priority": 0.28,
+      "brand_loyalty": 0.69,
+      "innovation_interest": 0.22
+    },
+    "preferences": {
+      "interests": [
+        "cooking",
+        "outdoors",
+        "reading"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C084",
+    "name": "Tomas Silva",
+    "occupation": "Retail worker",
+    "income_level": "low",
+    "budget": 52.0,
+    "personality": {
+      "price_sensitivity": 0.28,
+      "quality_priority": 0.97,
+      "brand_loyalty": 0.95,
+      "innovation_interest": 0.82
+    },
+    "preferences": {
+      "interests": [
+        "gaming",
+        "fitness"
+      ],
+      "preferred_brands": [
+        "Apple",
+        "Sony"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "brand_driven"
+  },
+  {
+    "id": "C085",
+    "name": "Chen Novak",
+    "occupation": "Warehouse worker",
+    "income_level": "low",
+    "budget": 63.0,
+    "personality": {
+      "price_sensitivity": 0.21,
+      "quality_priority": 0.22,
+      "brand_loyalty": 0.87,
+      "innovation_interest": 0.33
+    },
+    "preferences": {
+      "interests": [
+        "travel",
+        "fitness",
+        "music"
+      ],
+      "preferred_brands": [
+        "Generic",
+        "Sony"
+      ],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "quality_seeker"
+  },
+  {
+    "id": "C086",
+    "name": "Maria Novak",
+    "occupation": "Warehouse worker",
+    "income_level": "low",
+    "budget": 137.0,
+    "personality": {
+      "price_sensitivity": 0.01,
+      "quality_priority": 0.79,
+      "brand_loyalty": 0.24,
+      "innovation_interest": 0.32
+    },
+    "preferences": {
+      "interests": [
+        "music",
+        "reading",
+        "photography"
+      ],
+      "preferred_brands": [
+        "Generic"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "impulsive"
+  },
+  {
+    "id": "C087",
+    "name": "Hana Silva",
+    "occupation": "Student",
+    "income_level": "low",
+    "budget": 27.0,
+    "personality": {
+      "price_sensitivity": 0.51,
+      "quality_priority": 0.11,
+      "brand_loyalty": 0.5,
+      "innovation_interest": 0.95
+    },
+    "preferences": {
+      "interests": [
+        "fashion",
+        "reading"
+      ],
+      "preferred_brands": [
+        "Sony",
+        "Bose"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "impulsive"
+  },
+  {
+    "id": "C088",
+    "name": "Liam Okafor",
+    "occupation": "Retail worker",
+    "income_level": "low",
+    "budget": 199.0,
+    "personality": {
+      "price_sensitivity": 0.91,
+      "quality_priority": 0.07,
+      "brand_loyalty": 0.08,
+      "innovation_interest": 0.61
+    },
+    "preferences": {
+      "interests": [
+        "reading",
+        "outdoors",
+        "cooking"
+      ],
+      "preferred_brands": [
+        "Anker"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C089",
+    "name": "Kofi Rossi",
+    "occupation": "Retail worker",
+    "income_level": "low",
+    "budget": 98.0,
+    "personality": {
+      "price_sensitivity": 0.29,
+      "quality_priority": 0.51,
+      "brand_loyalty": 0.43,
+      "innovation_interest": 0.79
+    },
+    "preferences": {
+      "interests": [
+        "cooking",
+        "photography"
+      ],
+      "preferred_brands": [
+        "Bose"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "brand_driven"
+  },
+  {
+    "id": "C090",
+    "name": "Sam Khan",
+    "occupation": "Warehouse worker",
+    "income_level": "low",
+    "budget": 51.0,
+    "personality": {
+      "price_sensitivity": 0.1,
+      "quality_priority": 0.43,
+      "brand_loyalty": 0.67,
+      "innovation_interest": 0.37
+    },
+    "preferences": {
+      "interests": [
+        "fashion"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "research_driven"
+  },
+  {
+    "id": "C091",
+    "name": "Ravi Moreau",
+    "occupation": "Software engineer",
+    "income_level": "high",
+    "budget": 1772.0,
+    "personality": {
+      "price_sensitivity": 0.74,
+      "quality_priority": 0.81,
+      "brand_loyalty": 0.56,
+      "innovation_interest": 0.59
+    },
+    "preferences": {
+      "interests": [
+        "fashion"
+      ],
+      "preferred_brands": [
+        "Generic"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C092",
+    "name": "Tomas Okafor",
+    "occupation": "Teacher",
+    "income_level": "middle",
+    "budget": 330.0,
+    "personality": {
+      "price_sensitivity": 0.94,
+      "quality_priority": 0.42,
+      "brand_loyalty": 0.92,
+      "innovation_interest": 0.05
+    },
+    "preferences": {
+      "interests": [
+        "reading"
+      ],
+      "preferred_brands": [
+        "Apple",
+        "Generic"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C093",
+    "name": "Ines Tanaka",
+    "occupation": "Retail worker",
+    "income_level": "low",
+    "budget": 149.0,
+    "personality": {
+      "price_sensitivity": 0.48,
+      "quality_priority": 0.85,
+      "brand_loyalty": 0.35,
+      "innovation_interest": 0.56
+    },
+    "preferences": {
+      "interests": [
+        "reading",
+        "outdoors",
+        "technology"
+      ],
+      "preferred_brands": [
+        "Logitech",
+        "Generic"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "impulsive"
+  },
+  {
+    "id": "C094",
+    "name": "Sofia Novak",
+    "occupation": "Accountant",
+    "income_level": "middle",
+    "budget": 489.0,
+    "personality": {
+      "price_sensitivity": 0.03,
+      "quality_priority": 0.27,
+      "brand_loyalty": 0.76,
+      "innovation_interest": 0.92
+    },
+    "preferences": {
+      "interests": [
+        "fashion",
+        "music",
+        "fitness"
+      ],
+      "preferred_brands": [
+        "Logitech",
+        "Sony"
+      ],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "quality_seeker"
+  },
+  {
+    "id": "C095",
+    "name": "Noah Moreau",
+    "occupation": "Accountant",
+    "income_level": "middle",
+    "budget": 597.0,
+    "personality": {
+      "price_sensitivity": 0.75,
+      "quality_priority": 0.22,
+      "brand_loyalty": 0.42,
+      "innovation_interest": 0.34
+    },
+    "preferences": {
+      "interests": [
+        "reading",
+        "music",
+        "technology"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C096",
+    "name": "Lucas Patel",
+    "occupation": "Freelance designer",
+    "income_level": "middle",
+    "budget": 552.0,
+    "personality": {
+      "price_sensitivity": 0.75,
+      "quality_priority": 0.05,
+      "brand_loyalty": 0.08,
+      "innovation_interest": 0.44
+    },
+    "preferences": {
+      "interests": [
+        "travel",
+        "gaming"
+      ],
+      "preferred_brands": [
+        "Sony",
+        "Samsung"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C097",
+    "name": "Yuki Haddad",
+    "occupation": "Teacher",
+    "income_level": "middle",
+    "budget": 456.0,
+    "personality": {
+      "price_sensitivity": 0.11,
+      "quality_priority": 0.68,
+      "brand_loyalty": 0.59,
+      "innovation_interest": 0.53
+    },
+    "preferences": {
+      "interests": [
+        "technology"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "quality_seeker"
+  },
+  {
+    "id": "C098",
+    "name": "Alex Rossi",
+    "occupation": "Retail worker",
+    "income_level": "low",
+    "budget": 150.0,
+    "personality": {
+      "price_sensitivity": 0.95,
+      "quality_priority": 0.77,
+      "brand_loyalty": 0.76,
+      "innovation_interest": 0.29
+    },
+    "preferences": {
+      "interests": [
+        "fitness"
+      ],
+      "preferred_brands": [
+        "Anker"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C099",
+    "name": "Kofi Silva",
+    "occupation": "Freelance designer",
+    "income_level": "middle",
+    "budget": 570.0,
+    "personality": {
+      "price_sensitivity": 0.23,
+      "quality_priority": 0.56,
+      "brand_loyalty": 0.67,
+      "innovation_interest": 0.35
+    },
+    "preferences": {
+      "interests": [
+        "cooking"
+      ],
+      "preferred_brands": [
+        "Bose",
+        "Anker"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "quality_seeker"
+  },
+  {
+    "id": "C100",
+    "name": "Sofia Patel",
+    "occupation": "Accountant",
+    "income_level": "middle",
+    "budget": 435.0,
+    "personality": {
+      "price_sensitivity": 0.71,
+      "quality_priority": 0.42,
+      "brand_loyalty": 0.12,
+      "innovation_interest": 0.02
+    },
+    "preferences": {
+      "interests": [
+        "cooking",
+        "music",
+        "fashion"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C101",
+    "name": "Amara Novak",
+    "occupation": "Accountant",
+    "income_level": "middle",
+    "budget": 239.0,
+    "personality": {
+      "price_sensitivity": 0.44,
+      "quality_priority": 0.4,
+      "brand_loyalty": 0.08,
+      "innovation_interest": 0.87
+    },
+    "preferences": {
+      "interests": [
+        "music",
+        "outdoors",
+        "gaming"
+      ],
+      "preferred_brands": [
+        "Samsung"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "brand_driven"
+  },
+  {
+    "id": "C102",
+    "name": "Omar Novak",
+    "occupation": "Teacher",
+    "income_level": "middle",
+    "budget": 458.0,
+    "personality": {
+      "price_sensitivity": 0.96,
+      "quality_priority": 0.65,
+      "brand_loyalty": 0.15,
+      "innovation_interest": 0.1
+    },
+    "preferences": {
+      "interests": [
+        "music"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C103",
+    "name": "Amara Novak",
+    "occupation": "Small business owner",
+    "income_level": "high",
+    "budget": 1200.0,
+    "personality": {
+      "price_sensitivity": 0.49,
+      "quality_priority": 0.75,
+      "brand_loyalty": 0.76,
+      "innovation_interest": 0.45
+    },
+    "preferences": {
+      "interests": [
+        "photography"
+      ],
+      "preferred_brands": [
+        "Logitech"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "impulsive"
+  },
+  {
+    "id": "C104",
+    "name": "Hana Silva",
+    "occupation": "Retired",
+    "income_level": "middle",
+    "budget": 109.0,
+    "personality": {
+      "price_sensitivity": 0.8,
+      "quality_priority": 0.59,
+      "brand_loyalty": 0.35,
+      "innovation_interest": 0.07
+    },
+    "preferences": {
+      "interests": [
+        "travel",
+        "music"
+      ],
+      "preferred_brands": [
+        "Generic",
+        "Sony"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C105",
+    "name": "Ines Tanaka",
+    "occupation": "Student",
+    "income_level": "low",
+    "budget": 61.0,
+    "personality": {
+      "price_sensitivity": 0.59,
+      "quality_priority": 0.38,
+      "brand_loyalty": 0.58,
+      "innovation_interest": 0.95
+    },
+    "preferences": {
+      "interests": [
+        "photography",
+        "outdoors",
+        "fitness"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "research_driven"
+  },
+  {
+    "id": "C106",
+    "name": "Maria Tanaka",
+    "occupation": "Software engineer",
+    "income_level": "high",
+    "budget": 1849.0,
+    "personality": {
+      "price_sensitivity": 0.1,
+      "quality_priority": 0.9,
+      "brand_loyalty": 0.34,
+      "innovation_interest": 0.71
+    },
+    "preferences": {
+      "interests": [
+        "photography",
+        "outdoors"
+      ],
+      "preferred_brands": [
+        "Anker",
+        "Apple"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "brand_driven"
+  },
+  {
+    "id": "C107",
+    "name": "Amara Khan",
+    "occupation": "Small business owner",
+    "income_level": "high",
+    "budget": 975.0,
+    "personality": {
+      "price_sensitivity": 0.37,
+      "quality_priority": 0.28,
+      "brand_loyalty": 0.41,
+      "innovation_interest": 0.34
+    },
+    "preferences": {
+      "interests": [
+        "outdoors"
+      ],
+      "preferred_brands": [
+        "Bose",
+        "Samsung"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "quality_seeker"
+  },
+  {
+    "id": "C108",
+    "name": "Sam Patel",
+    "occupation": "Accountant",
+    "income_level": "middle",
+    "budget": 539.0,
+    "personality": {
+      "price_sensitivity": 0.72,
+      "quality_priority": 0.66,
+      "brand_loyalty": 0.91,
+      "innovation_interest": 0.87
+    },
+    "preferences": {
+      "interests": [
+        "cooking"
+      ],
+      "preferred_brands": [
+        "Logitech"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C109",
+    "name": "Amara Novak",
+    "occupation": "Software engineer",
+    "income_level": "high",
+    "budget": 1772.0,
+    "personality": {
+      "price_sensitivity": 0.66,
+      "quality_priority": 0.13,
+      "brand_loyalty": 0.71,
+      "innovation_interest": 0.08
+    },
+    "preferences": {
+      "interests": [
+        "outdoors",
+        "music",
+        "fashion"
+      ],
+      "preferred_brands": [
+        "Samsung",
+        "Sony"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "research_driven"
+  },
+  {
+    "id": "C110",
+    "name": "Liam Novak",
+    "occupation": "Nurse",
+    "income_level": "middle",
+    "budget": 189.0,
+    "personality": {
+      "price_sensitivity": 0.31,
+      "quality_priority": 0.95,
+      "brand_loyalty": 0.34,
+      "innovation_interest": 0.77
+    },
+    "preferences": {
+      "interests": [
+        "music",
+        "outdoors"
+      ],
+      "preferred_brands": [
+        "Generic",
+        "Logitech"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "brand_driven"
+  },
+  {
+    "id": "C111",
+    "name": "Sofia Novak",
+    "occupation": "Freelance designer",
+    "income_level": "middle",
+    "budget": 269.0,
+    "personality": {
+      "price_sensitivity": 0.04,
+      "quality_priority": 0.34,
+      "brand_loyalty": 0.77,
+      "innovation_interest": 0.13
+    },
+    "preferences": {
+      "interests": [
+        "photography",
+        "technology",
+        "fashion"
+      ],
+      "preferred_brands": [
+        "Logitech"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "brand_driven"
+  },
+  {
+    "id": "C112",
+    "name": "Ravi Tanaka",
+    "occupation": "Retired",
+    "income_level": "middle",
+    "budget": 238.0,
+    "personality": {
+      "price_sensitivity": 0.24,
+      "quality_priority": 0.44,
+      "brand_loyalty": 0.28,
+      "innovation_interest": 0.75
+    },
+    "preferences": {
+      "interests": [
+        "gaming",
+        "cooking"
+      ],
+      "preferred_brands": [
+        "Anker",
+        "Bose"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "brand_driven"
+  },
+  {
+    "id": "C113",
+    "name": "Omar Patel",
+    "occupation": "Warehouse worker",
+    "income_level": "low",
+    "budget": 65.0,
+    "personality": {
+      "price_sensitivity": 0.77,
+      "quality_priority": 0.78,
+      "brand_loyalty": 0.5,
+      "innovation_interest": 0.42
+    },
+    "preferences": {
+      "interests": [
+        "technology",
+        "photography"
+      ],
+      "preferred_brands": [
+        "Anker"
+      ],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C114",
+    "name": "Chen Rossi",
+    "occupation": "Warehouse worker",
+    "income_level": "low",
+    "budget": 161.0,
+    "personality": {
+      "price_sensitivity": 0.71,
+      "quality_priority": 0.52,
+      "brand_loyalty": 0.12,
+      "innovation_interest": 0.08
+    },
+    "preferences": {
+      "interests": [
+        "fashion"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C115",
+    "name": "Nadia Moreau",
+    "occupation": "Freelance designer",
+    "income_level": "middle",
+    "budget": 341.0,
+    "personality": {
+      "price_sensitivity": 0.82,
+      "quality_priority": 0.88,
+      "brand_loyalty": 0.93,
+      "innovation_interest": 0.41
+    },
+    "preferences": {
+      "interests": [
+        "music",
+        "cooking"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C116",
+    "name": "Maria Okafor",
+    "occupation": "Warehouse worker",
+    "income_level": "low",
+    "budget": 150.0,
+    "personality": {
+      "price_sensitivity": 0.32,
+      "quality_priority": 0.1,
+      "brand_loyalty": 0.71,
+      "innovation_interest": 0.34
+    },
+    "preferences": {
+      "interests": [
+        "fitness",
+        "photography",
+        "outdoors"
+      ],
+      "preferred_brands": [
+        "Sony",
+        "Generic"
+      ],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "brand_driven"
+  },
+  {
+    "id": "C117",
+    "name": "Priya Okafor",
+    "occupation": "Software engineer",
+    "income_level": "high",
+    "budget": 886.0,
+    "personality": {
+      "price_sensitivity": 0.26,
+      "quality_priority": 0.83,
+      "brand_loyalty": 0.55,
+      "innovation_interest": 0.73
+    },
+    "preferences": {
+      "interests": [
+        "music",
+        "technology"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "research_driven"
+  },
+  {
+    "id": "C118",
+    "name": "Nadia Patel",
+    "occupation": "Retired",
+    "income_level": "middle",
+    "budget": 203.0,
+    "personality": {
+      "price_sensitivity": 0.64,
+      "quality_priority": 0.62,
+      "brand_loyalty": 0.06,
+      "innovation_interest": 0.84
+    },
+    "preferences": {
+      "interests": [
+        "fitness",
+        "travel",
+        "fashion"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "quality_seeker"
+  },
+  {
+    "id": "C119",
+    "name": "Sam Berg",
+    "occupation": "Software engineer",
+    "income_level": "high",
+    "budget": 1514.0,
+    "personality": {
+      "price_sensitivity": 0.35,
+      "quality_priority": 0.57,
+      "brand_loyalty": 0.19,
+      "innovation_interest": 0.67
+    },
+    "preferences": {
+      "interests": [
+        "outdoors",
+        "reading",
+        "technology"
+      ],
+      "preferred_brands": [
+        "Generic"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "impulsive"
+  },
+  {
+    "id": "C120",
+    "name": "Diego Tanaka",
+    "occupation": "Accountant",
+    "income_level": "middle",
+    "budget": 575.0,
+    "personality": {
+      "price_sensitivity": 0.04,
+      "quality_priority": 0.39,
+      "brand_loyalty": 0.37,
+      "innovation_interest": 0.75
+    },
+    "preferences": {
+      "interests": [
+        "music",
+        "cooking",
+        "fitness"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "quality_seeker"
+  },
+  {
+    "id": "C121",
+    "name": "Sofia Novak",
+    "occupation": "Retired",
+    "income_level": "middle",
+    "budget": 112.0,
+    "personality": {
+      "price_sensitivity": 0.55,
+      "quality_priority": 0.81,
+      "brand_loyalty": 0.18,
+      "innovation_interest": 0.78
+    },
+    "preferences": {
+      "interests": [
+        "photography",
+        "technology",
+        "travel"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "research_driven"
+  },
+  {
+    "id": "C122",
+    "name": "Ravi Rossi",
+    "occupation": "Freelance designer",
+    "income_level": "middle",
+    "budget": 359.0,
+    "personality": {
+      "price_sensitivity": 0.79,
+      "quality_priority": 0.89,
+      "brand_loyalty": 0.32,
+      "innovation_interest": 0.31
+    },
+    "preferences": {
+      "interests": [
+        "gaming"
+      ],
+      "preferred_brands": [
+        "Samsung"
+      ],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C123",
+    "name": "Hana Haddad",
+    "occupation": "Freelance designer",
+    "income_level": "middle",
+    "budget": 447.0,
+    "personality": {
+      "price_sensitivity": 0.87,
+      "quality_priority": 0.33,
+      "brand_loyalty": 0.12,
+      "innovation_interest": 0.37
+    },
+    "preferences": {
+      "interests": [
+        "photography"
+      ],
+      "preferred_brands": [
+        "Bose",
+        "Samsung"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C124",
+    "name": "Amara Khan",
+    "occupation": "Warehouse worker",
+    "income_level": "low",
+    "budget": 50.0,
+    "personality": {
+      "price_sensitivity": 0.27,
+      "quality_priority": 0.08,
+      "brand_loyalty": 0.42,
+      "innovation_interest": 0.43
+    },
+    "preferences": {
+      "interests": [
+        "travel",
+        "reading"
+      ],
+      "preferred_brands": [
+        "Anker"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "impulsive"
+  },
+  {
+    "id": "C125",
+    "name": "Chen Silva",
+    "occupation": "Accountant",
+    "income_level": "middle",
+    "budget": 238.0,
+    "personality": {
+      "price_sensitivity": 0.43,
+      "quality_priority": 0.69,
+      "brand_loyalty": 0.35,
+      "innovation_interest": 0.04
+    },
+    "preferences": {
+      "interests": [
+        "fashion",
+        "cooking",
+        "fitness"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "research_driven"
+  },
+  {
+    "id": "C126",
+    "name": "Diego Moreau",
+    "occupation": "Nurse",
+    "income_level": "middle",
+    "budget": 346.0,
+    "personality": {
+      "price_sensitivity": 0.85,
+      "quality_priority": 0.68,
+      "brand_loyalty": 0.44,
+      "innovation_interest": 0.13
+    },
+    "preferences": {
+      "interests": [
+        "technology",
+        "fitness",
+        "photography"
+      ],
+      "preferred_brands": [
+        "Samsung"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C127",
+    "name": "Yuki Khan",
+    "occupation": "Teacher",
+    "income_level": "middle",
+    "budget": 163.0,
+    "personality": {
+      "price_sensitivity": 0.76,
+      "quality_priority": 0.57,
+      "brand_loyalty": 0.53,
+      "innovation_interest": 0.4
+    },
+    "preferences": {
+      "interests": [
+        "fitness",
+        "photography",
+        "fashion"
+      ],
+      "preferred_brands": [
+        "Sony",
+        "Samsung"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C128",
+    "name": "Priya Novak",
+    "occupation": "Retired",
+    "income_level": "middle",
+    "budget": 117.0,
+    "personality": {
+      "price_sensitivity": 0.7,
+      "quality_priority": 0.21,
+      "brand_loyalty": 0.61,
+      "innovation_interest": 0.69
+    },
+    "preferences": {
+      "interests": [
+        "fitness",
+        "photography"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "brand_driven"
+  },
+  {
+    "id": "C129",
+    "name": "Ravi Okafor",
+    "occupation": "Software engineer",
+    "income_level": "high",
+    "budget": 1014.0,
+    "personality": {
+      "price_sensitivity": 0.97,
+      "quality_priority": 0.99,
+      "brand_loyalty": 0.67,
+      "innovation_interest": 0.71
+    },
+    "preferences": {
+      "interests": [
+        "fitness"
+      ],
+      "preferred_brands": [
+        "Anker"
+      ],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C130",
+    "name": "Ravi Patel",
+    "occupation": "Student",
+    "income_level": "low",
+    "budget": 67.0,
+    "personality": {
+      "price_sensitivity": 0.12,
+      "quality_priority": 0.2,
+      "brand_loyalty": 0.14,
+      "innovation_interest": 0.79
+    },
+    "preferences": {
+      "interests": [
+        "outdoors",
+        "fitness"
+      ],
+      "preferred_brands": [
+        "Sony",
+        "Generic"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "impulsive"
+  },
+  {
+    "id": "C131",
+    "name": "Liam Moreau",
+    "occupation": "Freelance designer",
+    "income_level": "middle",
+    "budget": 175.0,
+    "personality": {
+      "price_sensitivity": 0.4,
+      "quality_priority": 0.72,
+      "brand_loyalty": 0.48,
+      "innovation_interest": 0.41
+    },
+    "preferences": {
+      "interests": [
+        "photography",
+        "outdoors"
+      ],
+      "preferred_brands": [
+        "Apple"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "quality_seeker"
+  },
+  {
+    "id": "C132",
+    "name": "Nadia Novak",
+    "occupation": "Student",
+    "income_level": "low",
+    "budget": 58.0,
+    "personality": {
+      "price_sensitivity": 0.64,
+      "quality_priority": 0.18,
+      "brand_loyalty": 0.97,
+      "innovation_interest": 0.43
+    },
+    "preferences": {
+      "interests": [
+        "fitness"
+      ],
+      "preferred_brands": [
+        "Logitech"
+      ],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "quality_seeker"
+  },
+  {
+    "id": "C133",
+    "name": "Ravi Okafor",
+    "occupation": "Teacher",
+    "income_level": "middle",
+    "budget": 214.0,
+    "personality": {
+      "price_sensitivity": 0.35,
+      "quality_priority": 0.94,
+      "brand_loyalty": 0.89,
+      "innovation_interest": 0.85
+    },
+    "preferences": {
+      "interests": [
+        "travel",
+        "outdoors",
+        "music"
+      ],
+      "preferred_brands": [
+        "Logitech",
+        "Apple"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "brand_driven"
+  },
+  {
+    "id": "C134",
+    "name": "Amara Patel",
+    "occupation": "Small business owner",
+    "income_level": "high",
+    "budget": 384.0,
+    "personality": {
+      "price_sensitivity": 0.94,
+      "quality_priority": 0.15,
+      "brand_loyalty": 0.66,
+      "innovation_interest": 0.72
+    },
+    "preferences": {
+      "interests": [
+        "music"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C135",
+    "name": "Alex Rossi",
+    "occupation": "Small business owner",
+    "income_level": "high",
+    "budget": 1417.0,
+    "personality": {
+      "price_sensitivity": 0.77,
+      "quality_priority": 0.26,
+      "brand_loyalty": 0.21,
+      "innovation_interest": 0.57
+    },
+    "preferences": {
+      "interests": [
+        "travel",
+        "photography"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C136",
+    "name": "Hana Tanaka",
+    "occupation": "Freelance designer",
+    "income_level": "middle",
+    "budget": 448.0,
+    "personality": {
+      "price_sensitivity": 0.41,
+      "quality_priority": 0.45,
+      "brand_loyalty": 0.69,
+      "innovation_interest": 0.16
+    },
+    "preferences": {
+      "interests": [
+        "fitness",
+        "cooking",
+        "outdoors"
+      ],
+      "preferred_brands": [
+        "Generic",
+        "Samsung"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "research_driven"
+  },
+  {
+    "id": "C137",
+    "name": "Chen Rossi",
+    "occupation": "Retired",
+    "income_level": "middle",
+    "budget": 206.0,
+    "personality": {
+      "price_sensitivity": 0.13,
+      "quality_priority": 0.37,
+      "brand_loyalty": 0.56,
+      "innovation_interest": 0.32
+    },
+    "preferences": {
+      "interests": [
+        "music"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "quality_seeker"
+  },
+  {
+    "id": "C138",
+    "name": "Amara Patel",
+    "occupation": "Warehouse worker",
+    "income_level": "low",
+    "budget": 110.0,
+    "personality": {
+      "price_sensitivity": 0.95,
+      "quality_priority": 0.86,
+      "brand_loyalty": 0.42,
+      "innovation_interest": 0.96
+    },
+    "preferences": {
+      "interests": [
+        "fitness"
+      ],
+      "preferred_brands": [
+        "Anker"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C139",
+    "name": "Yuki Tanaka",
+    "occupation": "Software engineer",
+    "income_level": "high",
+    "budget": 1594.0,
+    "personality": {
+      "price_sensitivity": 0.5,
+      "quality_priority": 0.31,
+      "brand_loyalty": 0.02,
+      "innovation_interest": 0.95
+    },
+    "preferences": {
+      "interests": [
+        "technology",
+        "reading"
+      ],
+      "preferred_brands": [
+        "Bose"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "research_driven"
+  },
+  {
+    "id": "C140",
+    "name": "Kofi Novak",
+    "occupation": "Retail worker",
+    "income_level": "low",
+    "budget": 107.0,
+    "personality": {
+      "price_sensitivity": 0.88,
+      "quality_priority": 0.65,
+      "brand_loyalty": 0.47,
+      "innovation_interest": 0.54
+    },
+    "preferences": {
+      "interests": [
+        "cooking",
+        "fashion",
+        "reading"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C141",
+    "name": "Ravi Okafor",
+    "occupation": "Freelance designer",
+    "income_level": "middle",
+    "budget": 221.0,
+    "personality": {
+      "price_sensitivity": 0.05,
+      "quality_priority": 0.56,
+      "brand_loyalty": 0.36,
+      "innovation_interest": 0.29
+    },
+    "preferences": {
+      "interests": [
+        "music"
+      ],
+      "preferred_brands": [
+        "Samsung"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "research_driven"
+  },
+  {
+    "id": "C142",
+    "name": "Maria Silva",
+    "occupation": "Freelance designer",
+    "income_level": "middle",
+    "budget": 240.0,
+    "personality": {
+      "price_sensitivity": 0.56,
+      "quality_priority": 0.37,
+      "brand_loyalty": 0.14,
+      "innovation_interest": 0.6
+    },
+    "preferences": {
+      "interests": [
+        "cooking",
+        "photography",
+        "outdoors"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "quality_seeker"
+  },
+  {
+    "id": "C143",
+    "name": "Tomas Okafor",
+    "occupation": "Freelance designer",
+    "income_level": "middle",
+    "budget": 444.0,
+    "personality": {
+      "price_sensitivity": 0.89,
+      "quality_priority": 0.14,
+      "brand_loyalty": 0.93,
+      "innovation_interest": 0.32
+    },
+    "preferences": {
+      "interests": [
+        "outdoors",
+        "reading",
+        "photography"
+      ],
+      "preferred_brands": [
+        "Anker",
+        "Samsung"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C144",
+    "name": "Noah Silva",
+    "occupation": "Small business owner",
+    "income_level": "high",
+    "budget": 1271.0,
+    "personality": {
+      "price_sensitivity": 0.82,
+      "quality_priority": 0.37,
+      "brand_loyalty": 0.67,
+      "innovation_interest": 0.98
+    },
+    "preferences": {
+      "interests": [
+        "reading",
+        "gaming"
+      ],
+      "preferred_brands": [
+        "Sony",
+        "Anker"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C145",
+    "name": "Maria Patel",
+    "occupation": "Warehouse worker",
+    "income_level": "low",
+    "budget": 58.0,
+    "personality": {
+      "price_sensitivity": 0.17,
+      "quality_priority": 0.63,
+      "brand_loyalty": 0.62,
+      "innovation_interest": 0.84
+    },
+    "preferences": {
+      "interests": [
+        "technology"
+      ],
+      "preferred_brands": [
+        "Samsung"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "brand_driven"
+  },
+  {
+    "id": "C146",
+    "name": "Liam Berg",
+    "occupation": "Retired",
+    "income_level": "middle",
+    "budget": 186.0,
+    "personality": {
+      "price_sensitivity": 0.15,
+      "quality_priority": 0.69,
+      "brand_loyalty": 0.41,
+      "innovation_interest": 0.77
+    },
+    "preferences": {
+      "interests": [
+        "cooking",
+        "photography",
+        "fashion"
+      ],
+      "preferred_brands": [
+        "Apple"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "quality_seeker"
+  },
+  {
+    "id": "C147",
+    "name": "Tomas Rossi",
+    "occupation": "Teacher",
+    "income_level": "middle",
+    "budget": 248.0,
+    "personality": {
+      "price_sensitivity": 0.91,
+      "quality_priority": 0.34,
+      "brand_loyalty": 0.35,
+      "innovation_interest": 0.77
+    },
+    "preferences": {
+      "interests": [
+        "travel"
+      ],
+      "preferred_brands": [
+        "Samsung",
+        "Apple"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C148",
+    "name": "Diego Berg",
+    "occupation": "Retired",
+    "income_level": "middle",
+    "budget": 220.0,
+    "personality": {
+      "price_sensitivity": 0.77,
+      "quality_priority": 0.7,
+      "brand_loyalty": 0.69,
+      "innovation_interest": 0.49
+    },
+    "preferences": {
+      "interests": [
+        "music",
+        "outdoors"
+      ],
+      "preferred_brands": [
+        "Bose"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C149",
+    "name": "Diego Rossi",
+    "occupation": "Retail worker",
+    "income_level": "low",
+    "budget": 105.0,
+    "personality": {
+      "price_sensitivity": 0.95,
+      "quality_priority": 0.8,
+      "brand_loyalty": 0.29,
+      "innovation_interest": 0.29
+    },
+    "preferences": {
+      "interests": [
+        "photography",
+        "gaming",
+        "outdoors"
+      ],
+      "preferred_brands": [
+        "Samsung",
+        "Anker"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C150",
+    "name": "Yuki Silva",
+    "occupation": "Student",
+    "income_level": "low",
+    "budget": 32.0,
+    "personality": {
+      "price_sensitivity": 0.27,
+      "quality_priority": 0.11,
+      "brand_loyalty": 0.74,
+      "innovation_interest": 0.24
+    },
+    "preferences": {
+      "interests": [
+        "cooking",
+        "photography"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "brand_driven"
+  },
+  {
+    "id": "C151",
+    "name": "Lucas Rossi",
+    "occupation": "Freelance designer",
+    "income_level": "middle",
+    "budget": 304.0,
+    "personality": {
+      "price_sensitivity": 0.77,
+      "quality_priority": 0.01,
+      "brand_loyalty": 0.55,
+      "innovation_interest": 0.93
+    },
+    "preferences": {
+      "interests": [
+        "cooking",
+        "travel"
+      ],
+      "preferred_brands": [
+        "Sony",
+        "Generic"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C152",
+    "name": "Sofia Silva",
+    "occupation": "Warehouse worker",
+    "income_level": "low",
+    "budget": 131.0,
+    "personality": {
+      "price_sensitivity": 0.57,
+      "quality_priority": 0.54,
+      "brand_loyalty": 0.72,
+      "innovation_interest": 0.94
+    },
+    "preferences": {
+      "interests": [
+        "fitness",
+        "travel"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "research_driven"
+  },
+  {
+    "id": "C153",
+    "name": "Liam Berg",
+    "occupation": "Retired",
+    "income_level": "middle",
+    "budget": 319.0,
+    "personality": {
+      "price_sensitivity": 0.3,
+      "quality_priority": 0.6,
+      "brand_loyalty": 0.93,
+      "innovation_interest": 0.34
+    },
+    "preferences": {
+      "interests": [
+        "gaming",
+        "music"
+      ],
+      "preferred_brands": [
+        "Apple"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "research_driven"
+  },
+  {
+    "id": "C154",
+    "name": "Sofia Patel",
+    "occupation": "Teacher",
+    "income_level": "middle",
+    "budget": 477.0,
+    "personality": {
+      "price_sensitivity": 0.46,
+      "quality_priority": 0.26,
+      "brand_loyalty": 0.19,
+      "innovation_interest": 0.74
+    },
+    "preferences": {
+      "interests": [
+        "fashion",
+        "outdoors"
+      ],
+      "preferred_brands": [
+        "Sony"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "brand_driven"
+  },
+  {
+    "id": "C155",
+    "name": "Chen Haddad",
+    "occupation": "Nurse",
+    "income_level": "middle",
+    "budget": 270.0,
+    "personality": {
+      "price_sensitivity": 0.67,
+      "quality_priority": 0.18,
+      "brand_loyalty": 0.14,
+      "innovation_interest": 0.32
+    },
+    "preferences": {
+      "interests": [
+        "travel",
+        "cooking"
+      ],
+      "preferred_brands": [
+        "Anker"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "quality_seeker"
+  },
+  {
+    "id": "C156",
+    "name": "Noah Novak",
+    "occupation": "Retail worker",
+    "income_level": "low",
+    "budget": 143.0,
+    "personality": {
+      "price_sensitivity": 0.57,
+      "quality_priority": 0.26,
+      "brand_loyalty": 0.36,
+      "innovation_interest": 0.24
+    },
+    "preferences": {
+      "interests": [
+        "outdoors",
+        "travel",
+        "music"
+      ],
+      "preferred_brands": [
+        "Samsung",
+        "Generic"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "research_driven"
+  },
+  {
+    "id": "C157",
+    "name": "Kofi Berg",
+    "occupation": "Small business owner",
+    "income_level": "high",
+    "budget": 1264.0,
+    "personality": {
+      "price_sensitivity": 0.22,
+      "quality_priority": 0.96,
+      "brand_loyalty": 0.48,
+      "innovation_interest": 0.45
+    },
+    "preferences": {
+      "interests": [
+        "gaming",
+        "reading",
+        "music"
+      ],
+      "preferred_brands": [
+        "Bose",
+        "Anker"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "impulsive"
+  },
+  {
+    "id": "C158",
+    "name": "Ines Berg",
+    "occupation": "Software engineer",
+    "income_level": "high",
+    "budget": 706.0,
+    "personality": {
+      "price_sensitivity": 0.36,
+      "quality_priority": 0.92,
+      "brand_loyalty": 0.11,
+      "innovation_interest": 0.83
+    },
+    "preferences": {
+      "interests": [
+        "cooking"
+      ],
+      "preferred_brands": [
+        "Bose",
+        "Sony"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "brand_driven"
+  },
+  {
+    "id": "C159",
+    "name": "Liam Berg",
+    "occupation": "Student",
+    "income_level": "low",
+    "budget": 73.0,
+    "personality": {
+      "price_sensitivity": 0.21,
+      "quality_priority": 0.58,
+      "brand_loyalty": 0.09,
+      "innovation_interest": 0.51
+    },
+    "preferences": {
+      "interests": [
+        "reading",
+        "technology"
+      ],
+      "preferred_brands": [
+        "Bose",
+        "Logitech"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "research_driven"
+  },
+  {
+    "id": "C160",
+    "name": "Sam Silva",
+    "occupation": "Small business owner",
+    "income_level": "high",
+    "budget": 1167.0,
+    "personality": {
+      "price_sensitivity": 0.72,
+      "quality_priority": 0.4,
+      "brand_loyalty": 0.82,
+      "innovation_interest": 0.75
+    },
+    "preferences": {
+      "interests": [
+        "music",
+        "outdoors"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C161",
+    "name": "Kofi Moreau",
+    "occupation": "Warehouse worker",
+    "income_level": "low",
+    "budget": 127.0,
+    "personality": {
+      "price_sensitivity": 0.99,
+      "quality_priority": 0.47,
+      "brand_loyalty": 0.29,
+      "innovation_interest": 0.18
+    },
+    "preferences": {
+      "interests": [
+        "fashion",
+        "reading"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C162",
+    "name": "Sofia Berg",
+    "occupation": "Retail worker",
+    "income_level": "low",
+    "budget": 140.0,
+    "personality": {
+      "price_sensitivity": 0.96,
+      "quality_priority": 0.87,
+      "brand_loyalty": 0.13,
+      "innovation_interest": 0.86
+    },
+    "preferences": {
+      "interests": [
+        "fitness",
+        "gaming",
+        "technology"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C163",
+    "name": "Hana Moreau",
+    "occupation": "Nurse",
+    "income_level": "middle",
+    "budget": 229.0,
+    "personality": {
+      "price_sensitivity": 0.46,
+      "quality_priority": 0.72,
+      "brand_loyalty": 0.42,
+      "innovation_interest": 0.38
+    },
+    "preferences": {
+      "interests": [
+        "gaming",
+        "music"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "brand_driven"
+  },
+  {
+    "id": "C164",
+    "name": "Priya Patel",
+    "occupation": "Nurse",
+    "income_level": "middle",
+    "budget": 167.0,
+    "personality": {
+      "price_sensitivity": 0.42,
+      "quality_priority": 0.77,
+      "brand_loyalty": 0.88,
+      "innovation_interest": 0.02
+    },
+    "preferences": {
+      "interests": [
+        "reading",
+        "technology"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "quality_seeker"
+  },
+  {
+    "id": "C165",
+    "name": "Nadia Okafor",
+    "occupation": "Student",
+    "income_level": "low",
+    "budget": 49.0,
+    "personality": {
+      "price_sensitivity": 0.04,
+      "quality_priority": 0.44,
+      "brand_loyalty": 0.54,
+      "innovation_interest": 0.75
+    },
+    "preferences": {
+      "interests": [
+        "reading",
+        "cooking",
+        "outdoors"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "brand_driven"
+  },
+  {
+    "id": "C166",
+    "name": "Maria Berg",
+    "occupation": "Teacher",
+    "income_level": "middle",
+    "budget": 452.0,
+    "personality": {
+      "price_sensitivity": 0.88,
+      "quality_priority": 0.99,
+      "brand_loyalty": 0.52,
+      "innovation_interest": 0.41
+    },
+    "preferences": {
+      "interests": [
+        "fitness",
+        "fashion",
+        "photography"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C167",
+    "name": "Kofi Novak",
+    "occupation": "Freelance designer",
+    "income_level": "middle",
+    "budget": 407.0,
+    "personality": {
+      "price_sensitivity": 0.94,
+      "quality_priority": 0.67,
+      "brand_loyalty": 0.79,
+      "innovation_interest": 0.32
+    },
+    "preferences": {
+      "interests": [
+        "fitness",
+        "outdoors"
+      ],
+      "preferred_brands": [
+        "Apple"
+      ],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C168",
+    "name": "Kofi Berg",
+    "occupation": "Software engineer",
+    "income_level": "high",
+    "budget": 1485.0,
+    "personality": {
+      "price_sensitivity": 0.3,
+      "quality_priority": 0.71,
+      "brand_loyalty": 0.81,
+      "innovation_interest": 0.91
+    },
+    "preferences": {
+      "interests": [
+        "fashion"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "research_driven"
+  },
+  {
+    "id": "C169",
+    "name": "Maria Okafor",
+    "occupation": "Retail worker",
+    "income_level": "low",
+    "budget": 136.0,
+    "personality": {
+      "price_sensitivity": 0.2,
+      "quality_priority": 0.65,
+      "brand_loyalty": 0.92,
+      "innovation_interest": 0.85
+    },
+    "preferences": {
+      "interests": [
+        "reading",
+        "technology",
+        "music"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "brand_driven"
+  },
+  {
+    "id": "C170",
+    "name": "Noah Silva",
+    "occupation": "Accountant",
+    "income_level": "middle",
+    "budget": 308.0,
+    "personality": {
+      "price_sensitivity": 0.72,
+      "quality_priority": 0.56,
+      "brand_loyalty": 0.48,
+      "innovation_interest": 0.87
+    },
+    "preferences": {
+      "interests": [
+        "music"
+      ],
+      "preferred_brands": [
+        "Generic",
+        "Bose"
+      ],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C171",
+    "name": "Elena Rossi",
+    "occupation": "Accountant",
+    "income_level": "middle",
+    "budget": 473.0,
+    "personality": {
+      "price_sensitivity": 0.7,
+      "quality_priority": 0.7,
+      "brand_loyalty": 0.4,
+      "innovation_interest": 0.24
+    },
+    "preferences": {
+      "interests": [
+        "cooking",
+        "travel",
+        "outdoors"
+      ],
+      "preferred_brands": [
+        "Anker"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "impulsive"
+  },
+  {
+    "id": "C172",
+    "name": "Diego Moreau",
+    "occupation": "Accountant",
+    "income_level": "middle",
+    "budget": 411.0,
+    "personality": {
+      "price_sensitivity": 0.47,
+      "quality_priority": 0.8,
+      "brand_loyalty": 0.72,
+      "innovation_interest": 0.76
+    },
+    "preferences": {
+      "interests": [
+        "reading"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "brand_driven"
+  },
+  {
+    "id": "C173",
+    "name": "Liam Tanaka",
+    "occupation": "Freelance designer",
+    "income_level": "middle",
+    "budget": 437.0,
+    "personality": {
+      "price_sensitivity": 0.15,
+      "quality_priority": 0.26,
+      "brand_loyalty": 0.93,
+      "innovation_interest": 0.58
+    },
+    "preferences": {
+      "interests": [
+        "fashion"
+      ],
+      "preferred_brands": [
+        "Generic",
+        "Apple"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "impulsive"
+  },
+  {
+    "id": "C174",
+    "name": "Hana Novak",
+    "occupation": "Retired",
+    "income_level": "middle",
+    "budget": 260.0,
+    "personality": {
+      "price_sensitivity": 0.55,
+      "quality_priority": 0.94,
+      "brand_loyalty": 0.34,
+      "innovation_interest": 0.76
+    },
+    "preferences": {
+      "interests": [
+        "fitness"
+      ],
+      "preferred_brands": [
+        "Anker",
+        "Bose"
+      ],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "research_driven"
+  },
+  {
+    "id": "C175",
+    "name": "Sam Silva",
+    "occupation": "Student",
+    "income_level": "low",
+    "budget": 117.0,
+    "personality": {
+      "price_sensitivity": 0.92,
+      "quality_priority": 0.54,
+      "brand_loyalty": 0.64,
+      "innovation_interest": 0.06
+    },
+    "preferences": {
+      "interests": [
+        "fashion"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C176",
+    "name": "Tomas Patel",
+    "occupation": "Accountant",
+    "income_level": "middle",
+    "budget": 667.0,
+    "personality": {
+      "price_sensitivity": 0.23,
+      "quality_priority": 0.71,
+      "brand_loyalty": 0.01,
+      "innovation_interest": 0.51
+    },
+    "preferences": {
+      "interests": [
+        "photography",
+        "technology"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "quality_seeker"
+  },
+  {
+    "id": "C177",
+    "name": "Nadia Haddad",
+    "occupation": "Teacher",
+    "income_level": "middle",
+    "budget": 241.0,
+    "personality": {
+      "price_sensitivity": 0.55,
+      "quality_priority": 0.01,
+      "brand_loyalty": 0.53,
+      "innovation_interest": 0.27
+    },
+    "preferences": {
+      "interests": [
+        "music"
+      ],
+      "preferred_brands": [
+        "Apple",
+        "Generic"
+      ],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "quality_seeker"
+  },
+  {
+    "id": "C178",
+    "name": "Elena Rossi",
+    "occupation": "Retail worker",
+    "income_level": "low",
+    "budget": 184.0,
+    "personality": {
+      "price_sensitivity": 0.62,
+      "quality_priority": 0.25,
+      "brand_loyalty": 0.35,
+      "innovation_interest": 0.79
+    },
+    "preferences": {
+      "interests": [
+        "gaming"
+      ],
+      "preferred_brands": [
+        "Logitech"
+      ],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "impulsive"
+  },
+  {
+    "id": "C179",
+    "name": "Ravi Rossi",
+    "occupation": "Freelance designer",
+    "income_level": "middle",
+    "budget": 157.0,
+    "personality": {
+      "price_sensitivity": 0.65,
+      "quality_priority": 0.86,
+      "brand_loyalty": 0.76,
+      "innovation_interest": 0.09
+    },
+    "preferences": {
+      "interests": [
+        "technology",
+        "fitness",
+        "music"
+      ],
+      "preferred_brands": [
+        "Generic"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "research_driven"
+  },
+  {
+    "id": "C180",
+    "name": "Yuki Tanaka",
+    "occupation": "Software engineer",
+    "income_level": "high",
+    "budget": 1817.0,
+    "personality": {
+      "price_sensitivity": 0.64,
+      "quality_priority": 0.33,
+      "brand_loyalty": 0.98,
+      "innovation_interest": 0.97
+    },
+    "preferences": {
+      "interests": [
+        "photography",
+        "travel",
+        "technology"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "quality_seeker"
+  },
+  {
+    "id": "C181",
+    "name": "Alex Tanaka",
+    "occupation": "Accountant",
+    "income_level": "middle",
+    "budget": 500.0,
+    "personality": {
+      "price_sensitivity": 0.93,
+      "quality_priority": 0.9,
+      "brand_loyalty": 0.56,
+      "innovation_interest": 0.03
+    },
+    "preferences": {
+      "interests": [
+        "fashion"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C182",
+    "name": "Elena Novak",
+    "occupation": "Software engineer",
+    "income_level": "high",
+    "budget": 1811.0,
+    "personality": {
+      "price_sensitivity": 0.16,
+      "quality_priority": 0.24,
+      "brand_loyalty": 0.83,
+      "innovation_interest": 0.39
+    },
+    "preferences": {
+      "interests": [
+        "music",
+        "outdoors",
+        "cooking"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "impulsive"
+  },
+  {
+    "id": "C183",
+    "name": "Amara Silva",
+    "occupation": "Small business owner",
+    "income_level": "high",
+    "budget": 859.0,
+    "personality": {
+      "price_sensitivity": 0.44,
+      "quality_priority": 0.84,
+      "brand_loyalty": 0.34,
+      "innovation_interest": 0.77
+    },
+    "preferences": {
+      "interests": [
+        "photography",
+        "gaming"
+      ],
+      "preferred_brands": [
+        "Anker"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "research_driven"
+  },
+  {
+    "id": "C184",
+    "name": "Yuki Khan",
+    "occupation": "Small business owner",
+    "income_level": "high",
+    "budget": 468.0,
+    "personality": {
+      "price_sensitivity": 0.43,
+      "quality_priority": 0.68,
+      "brand_loyalty": 0.66,
+      "innovation_interest": 0.09
+    },
+    "preferences": {
+      "interests": [
+        "fitness",
+        "fashion"
+      ],
+      "preferred_brands": [
+        "Generic",
+        "Logitech"
+      ],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "impulsive"
+  },
+  {
+    "id": "C185",
+    "name": "Hana Moreau",
+    "occupation": "Teacher",
+    "income_level": "middle",
+    "budget": 288.0,
+    "personality": {
+      "price_sensitivity": 0.74,
+      "quality_priority": 0.32,
+      "brand_loyalty": 0.11,
+      "innovation_interest": 0.01
+    },
+    "preferences": {
+      "interests": [
+        "fitness"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C186",
+    "name": "Ravi Khan",
+    "occupation": "Retail worker",
+    "income_level": "low",
+    "budget": 192.0,
+    "personality": {
+      "price_sensitivity": 0.43,
+      "quality_priority": 0.56,
+      "brand_loyalty": 0.51,
+      "innovation_interest": 0.1
+    },
+    "preferences": {
+      "interests": [
+        "cooking",
+        "fashion",
+        "technology"
+      ],
+      "preferred_brands": [
+        "Bose"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "impulsive"
+  },
+  {
+    "id": "C187",
+    "name": "Ines Berg",
+    "occupation": "Nurse",
+    "income_level": "middle",
+    "budget": 236.0,
+    "personality": {
+      "price_sensitivity": 0.78,
+      "quality_priority": 0.72,
+      "brand_loyalty": 0.56,
+      "innovation_interest": 0.99
+    },
+    "preferences": {
+      "interests": [
+        "fashion",
+        "fitness",
+        "outdoors"
+      ],
+      "preferred_brands": [
+        "Samsung"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C188",
+    "name": "Diego Okafor",
+    "occupation": "Retired",
+    "income_level": "middle",
+    "budget": 206.0,
+    "personality": {
+      "price_sensitivity": 0.49,
+      "quality_priority": 0.06,
+      "brand_loyalty": 0.43,
+      "innovation_interest": 0.42
+    },
+    "preferences": {
+      "interests": [
+        "photography",
+        "gaming",
+        "reading"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "quality_seeker"
+  },
+  {
+    "id": "C189",
+    "name": "Amara Haddad",
+    "occupation": "Accountant",
+    "income_level": "middle",
+    "budget": 617.0,
+    "personality": {
+      "price_sensitivity": 0.3,
+      "quality_priority": 0.95,
+      "brand_loyalty": 0.33,
+      "innovation_interest": 0.62
+    },
+    "preferences": {
+      "interests": [
+        "reading",
+        "fitness",
+        "travel"
+      ],
+      "preferred_brands": [
+        "Anker"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "research_driven"
+  },
+  {
+    "id": "C190",
+    "name": "Ines Tanaka",
+    "occupation": "Teacher",
+    "income_level": "middle",
+    "budget": 316.0,
+    "personality": {
+      "price_sensitivity": 0.2,
+      "quality_priority": 0.31,
+      "brand_loyalty": 0.96,
+      "innovation_interest": 0.97
+    },
+    "preferences": {
+      "interests": [
+        "travel",
+        "fashion"
+      ],
+      "preferred_brands": [
+        "Sony"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "research_driven"
+  },
+  {
+    "id": "C191",
+    "name": "Omar Rossi",
+    "occupation": "Student",
+    "income_level": "low",
+    "budget": 57.0,
+    "personality": {
+      "price_sensitivity": 0.2,
+      "quality_priority": 1.0,
+      "brand_loyalty": 0.18,
+      "innovation_interest": 0.77
+    },
+    "preferences": {
+      "interests": [
+        "music",
+        "fashion",
+        "photography"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "research_driven"
+  },
+  {
+    "id": "C192",
+    "name": "Hana Patel",
+    "occupation": "Freelance designer",
+    "income_level": "middle",
+    "budget": 590.0,
+    "personality": {
+      "price_sensitivity": 0.3,
+      "quality_priority": 0.25,
+      "brand_loyalty": 0.15,
+      "innovation_interest": 0.42
+    },
+    "preferences": {
+      "interests": [
+        "fashion",
+        "outdoors",
+        "reading"
+      ],
+      "preferred_brands": [
+        "Sony",
+        "Samsung"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "quality_seeker"
+  },
+  {
+    "id": "C193",
+    "name": "Diego Novak",
+    "occupation": "Nurse",
+    "income_level": "middle",
+    "budget": 481.0,
+    "personality": {
+      "price_sensitivity": 0.9,
+      "quality_priority": 0.54,
+      "brand_loyalty": 0.64,
+      "innovation_interest": 0.08
+    },
+    "preferences": {
+      "interests": [
+        "technology",
+        "fashion",
+        "cooking"
+      ],
+      "preferred_brands": [
+        "Sony"
+      ],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C194",
+    "name": "Hana Moreau",
+    "occupation": "Small business owner",
+    "income_level": "high",
+    "budget": 1101.0,
+    "personality": {
+      "price_sensitivity": 0.1,
+      "quality_priority": 0.22,
+      "brand_loyalty": 0.75,
+      "innovation_interest": 0.56
+    },
+    "preferences": {
+      "interests": [
+        "reading",
+        "outdoors"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "brand_driven"
+  },
+  {
+    "id": "C195",
+    "name": "Priya Novak",
+    "occupation": "Retail worker",
+    "income_level": "low",
+    "budget": 129.0,
+    "personality": {
+      "price_sensitivity": 1.0,
+      "quality_priority": 0.48,
+      "brand_loyalty": 0.3,
+      "innovation_interest": 0.92
+    },
+    "preferences": {
+      "interests": [
+        "cooking",
+        "photography"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C196",
+    "name": "Noah Silva",
+    "occupation": "Accountant",
+    "income_level": "middle",
+    "budget": 614.0,
+    "personality": {
+      "price_sensitivity": 0.48,
+      "quality_priority": 0.48,
+      "brand_loyalty": 0.44,
+      "innovation_interest": 0.7
+    },
+    "preferences": {
+      "interests": [
+        "music",
+        "technology",
+        "cooking"
+      ],
+      "preferred_brands": [
+        "Sony",
+        "Logitech"
+      ],
+      "purchase_frequency": "rare"
+    },
+    "decision_style": "quality_seeker"
+  },
+  {
+    "id": "C197",
+    "name": "Ravi Haddad",
+    "occupation": "Accountant",
+    "income_level": "middle",
+    "budget": 690.0,
+    "personality": {
+      "price_sensitivity": 0.93,
+      "quality_priority": 0.74,
+      "brand_loyalty": 0.52,
+      "innovation_interest": 0.55
+    },
+    "preferences": {
+      "interests": [
+        "gaming",
+        "fashion"
+      ],
+      "preferred_brands": [
+        "Apple",
+        "Generic"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "budget_conscious"
+  },
+  {
+    "id": "C198",
+    "name": "Elena Silva",
+    "occupation": "Retired",
+    "income_level": "middle",
+    "budget": 189.0,
+    "personality": {
+      "price_sensitivity": 0.66,
+      "quality_priority": 0.4,
+      "brand_loyalty": 0.74,
+      "innovation_interest": 0.88
+    },
+    "preferences": {
+      "interests": [
+        "travel"
+      ],
+      "preferred_brands": [
+        "Generic",
+        "Sony"
+      ],
+      "purchase_frequency": "frequent"
+    },
+    "decision_style": "research_driven"
+  },
+  {
+    "id": "C199",
+    "name": "Chen Rossi",
+    "occupation": "Retired",
+    "income_level": "middle",
+    "budget": 350.0,
+    "personality": {
+      "price_sensitivity": 0.1,
+      "quality_priority": 0.87,
+      "brand_loyalty": 0.19,
+      "innovation_interest": 0.33
+    },
+    "preferences": {
+      "interests": [
+        "cooking",
+        "fashion",
+        "outdoors"
+      ],
+      "preferred_brands": [
+        "Sony",
+        "Samsung"
+      ],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "quality_seeker"
+  },
+  {
+    "id": "C200",
+    "name": "Tomas Patel",
+    "occupation": "Teacher",
+    "income_level": "middle",
+    "budget": 193.0,
+    "personality": {
+      "price_sensitivity": 0.85,
+      "quality_priority": 0.62,
+      "brand_loyalty": 0.81,
+      "innovation_interest": 0.71
+    },
+    "preferences": {
+      "interests": [
+        "fitness",
+        "cooking",
+        "music"
+      ],
+      "preferred_brands": [],
+      "purchase_frequency": "occasional"
+    },
+    "decision_style": "budget_conscious"
+  }
+]

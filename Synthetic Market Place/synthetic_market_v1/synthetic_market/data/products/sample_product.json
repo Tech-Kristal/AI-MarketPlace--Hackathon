@@ -1,0 +1,15 @@
+{
+    "product_id": "P001",
+    "name": "SoundX Pro",
+    "category": "Electronics",
+    "price": 80,
+    "currency": "USD",
+    "features": {
+        "battery_life": "40 hours",
+        "noise_cancellation": true,
+        "bluetooth": true,
+        "water_resistance": false
+    },
+    "target_audience": ["students", "professionals", "music_lovers"],
+    "description": "Wireless headphones"
+}
