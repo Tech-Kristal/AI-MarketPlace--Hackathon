@@ -1,4 +1,4 @@
-# Synthetic Market V1
+# Synthetic Market 
 
 ### AI-Powered Synthetic Consumer Research Platform
 
