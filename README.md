@@ -1,6 +1,7 @@
 # Synthetic Market 
 
 ### AI-Powered Synthetic Consumer Research Platform
+ ![alt text](app_icon.png)
 
 Synthetic Market is a Python-based desktop application that simulates how different customer profiles might respond to a product, its features, and its pricing.
 
@@ -18,6 +19,7 @@ The application supports two evaluation modes:
 ## 1. Key Features
 
 ### Dashboard
+![alt text](Dashbord.png)
 - Overview of saved products and simulations.
 - Evaluation statistics.
 - Gemini API configuration status.
@@ -25,6 +27,7 @@ The application supports two evaluation modes:
 - Quick navigation and decision charts.
 
 ### Product Workspace
+
 Three ways to add products:
 
 - **Product URL:** Extracts publicly available product information using JSON-LD and Open Graph metadata.
@@ -48,6 +51,7 @@ Every product goes through an editable review screen before being saved.
 - Explore income and occupation distributions.
 
 ### Simulation Center
+![alt text](simulations-1.png)
 - Select a saved product.
 - Choose a customer population.
 - Configure the evaluation mode.
