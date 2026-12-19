@@ -1,0 +1,20 @@
+# Environment
+.env
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Database
+data/*.db
+data/*.sqlite3
+
+# Generated reports
+reports/*
+
+# IDE
+.vscode/
+.idea/
